@@ -1,0 +1,172 @@
+<!-- Beauty & Personal Care Category Page - AmaClone --><!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beauty & Personal Care - AmaClone</title>  <style>
+    body{margin:0;font-family:'Inter',sans-serif;background:#f5f6f6;color:#111}
+    a{text-decoration:none;color:#111}
+
+    .header{background:#131921;color:#fff;padding:10px 0}
+    .container{width:95%;max-width:1300px;margin:auto}
+    .header-content{display:flex;align-items:center;gap:20px}
+    .logo a{font-size:24px;font-weight:700;color:#fff}
+
+    .search-bar{display:flex;flex:1}
+    .category-selector{padding:10px;background:#eee;border:1px solid #888}
+    .search-bar input{flex:1;padding:10px;border:1px solid #888}
+    .search-btn{padding:10px 14px;background:#febd69;border:none;cursor:pointer}
+
+    .header-actions a{color:#fff;margin-left:18px;font-size:14px}
+
+    .header-nav{background:#232f3e;padding:8px 0;color:#fff}
+    .nav-links{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+    .nav-links a{color:#fff;font-size:14px}
+
+    .category-layout{display:flex;gap:25px;margin-top:25px}
+
+    .filters-sidebar{width:250px;background:#fff;padding:15px;border-radius:8px;box-shadow:0 0 5px rgba(0,0,0,0.1)}
+    .filter-group{margin-bottom:20px}
+
+    .products-section{flex:1}
+    .category-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+    .products-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+
+    .product-card{background:#fff;padding:14px;border-radius:8px;box-shadow:0 0 5px rgba(0,0,0,0.1)}
+    .product-card img{width:100%;height:220px;object-fit:cover;border-radius:6px}
+    .product-info h3{font-size:16px;margin:10px 0 6px}
+
+    .rating{color:#ffa41c;font-size:14px;margin-bottom:6px}
+    .price{font-weight:700;font-size:18px;margin-bottom:4px}
+    .original-price{text-decoration:line-through;color:#777;font-size:13px;margin-left:6px}
+    .add-to-cart-btn{margin-top:10px;width:100%;padding:10px;background:#c45500;color:#fff;border:none;border-radius:6px;cursor:pointer}
+
+    .footer{background:#232f3e;color:#fff;margin-top:30px;padding-top:20px}
+    .footer-columns{display:flex;justify-content:space-between;flex-wrap:wrap}
+    .footer-bottom{text-align:center;padding:10px;font-size:14px;border-top:1px solid #444;margin-top:15px}
+  </style></head><body>
+<header class="header">
+  <div class="container header-content">
+    <div class="logo"><a href="index.html">AmaClone</a></div><div class="search-bar">
+  <select class="category-selector">
+    <option>All</option>
+    <option>Electronics</option>
+    <option>Fashion</option>
+    <option>Sports</option>
+    <option>Books</option>
+    <option selected>Beauty & Personal Care</option>
+  </select>
+  <input type="text" placeholder="Search beauty products..." />
+  <button class="search-btn">🔍</button>
+</div>
+
+<div class="header-actions">
+  <a href="login.html">Hello, Sign in<br>Account & Lists</a>
+  <a href="orders.html">Returns & Orders</a>
+  <a href="cart.html">🛒 Cart (0)</a>
+</div>
+
+  </div>
+</header><nav class="header-nav">
+  <div class="container">
+    <ul class="nav-links">
+      <li><a href="#">All</a></li>
+      <li><a href="#">Today's Deals</a></li>
+      <li><a href="#">Customer Service</a></li>
+      <li><a href="#">Beauty</a></li>
+      <li><a href="#">Sell</a></li>
+    </ul>
+  </div>
+</nav><main class="category-page">
+  <div class="container">
+    <div class="category-layout"><aside class="filters-sidebar">
+    <h3>Filters</h3>
+
+    <div class="filter-group">
+      <h4>Category</h4>
+      <label><input type="checkbox"> Skin Care</label><br>
+      <label><input type="checkbox"> Hair Care</label><br>
+      <label><input type="checkbox"> Makeup</label><br>
+      <label><input type="checkbox"> Bath & Body</label><br>
+      <label><input type="checkbox"> Men's Grooming</label>
+    </div>
+
+    <div class="filter-group">
+      <h4>Brand</h4>
+      <label><input type="checkbox"> L'Oréal</label><br>
+      <label><input type="checkbox"> Nivea</label><br>
+      <label><input type="checkbox"> Dove</label><br>
+      <label><input type="checkbox"> Lakme</label><br>
+      <label><input type="checkbox"> Maybelline</label>
+    </div>
+
+    <div class="filter-group">
+      <h4>Customer Rating</h4>
+      <label><input type="checkbox"> ⭐⭐⭐⭐⭐ & Up</label><br>
+      <label><input type="checkbox"> ⭐⭐⭐⭐ & Up</label><br>
+      <label><input type="checkbox"> ⭐⭐⭐ & Up</label>
+    </div>
+  </aside>
+
+  <section class="products-section">
+    <div class="category-header">
+      <h1>Beauty & Personal Care</h1>
+    </div>
+
+    <div class="products-grid">
+
+      <div class="product-card">
+        <img src="https://images.pexels.com/photos/3737592/pexels-photo-3737592.jpeg?w=400" />
+        <div class="product-info">
+          <h3>Aloe Vera Skin Moisturizer</h3>
+          <div class="rating">⭐⭐⭐⭐⭐ (4,500)</div>
+          <div class="price">$12.99 <span class="original-price">$18.99</span></div>
+          <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images.pexels.com/photos/2442898/pexels-photo-2442898.jpeg?w=400" />
+        <div class="product-info">
+          <h3>Herbal Shampoo</h3>
+          <div class="rating">⭐⭐⭐⭐ (2,210)</div>
+          <div class="price">$9.99</div>
+          <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images.pexels.com/photos/3737591/pexels-photo-3737591.jpeg?w=400" />
+        <div class="product-info">
+          <h3>Organic Face Cleanser</h3>
+          <div class="rating">⭐⭐⭐⭐⭐ (6,310)</div>
+          <div class="price">$15.99</div>
+          <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images.pexels.com/photos/7446674/pexels-photo-7446674.jpeg?w=400" />
+        <div class="product-info">
+          <h3>Perfume - Floral Essence</h3>
+          <div class="rating">⭐⭐⭐⭐ (1,920)</div>
+          <div class="price">$29.99</div>
+          <button class="add-to-cart-btn">Add to Cart</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+  </div>
+</main><footer class="footer">
+  <div class="container footer-columns">
+    <div class="footer-column"><h4>Get to Know Us</h4></div>
+    <div class="footer-column"><h4>Make Money</h4></div>
+    <div class="footer-column"><h4>Customer Service</h4></div>
+    <div class="footer-column"><h4>Connect</h4></div>
+  </div>
+  <div class="footer-bottom">© 2025 AmaClone</div>
+</footer></body>
+</html>
